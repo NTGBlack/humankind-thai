@@ -1,6 +1,6 @@
 # Humankind แปลไทย — Thai translation mod for HUMANKIND
 
-**For HUMANKIND (Steam, tested on 1.31.4851) · Windows · BepInEx 5 (included) · v1.0.0**
+**For HUMANKIND (Steam, tested on 1.31.4851) · Windows · BepInEx 5 (included) · v1.0.1**
 
 mod แปลไทย **ทั้งเกม** (ประมาณ 46,000 บรรทัด รวม DLC ทุกตัว) ทำงานในเกมโดยตรง ไม่แก้ไฟล์เกม — Thai translation of the whole game, runs inside the game, no game file is changed.
 
@@ -21,7 +21,7 @@ mod แปลไทย **ทั้งเกม** (ประมาณ 46,000 บ�
 
 ## วิธีติดตั้ง
 
-1. โหลด `Humankind_Thai_1.0.0_with_BepInEx.zip`
+1. โหลด `Humankind_Thai_1.0.1_with_BepInEx.zip`
 2. Steam → คลิกขวาที่ Humankind → **Manage → Browse local files**
 3. แตกไฟล์ **ทั้งหมด** ลงโฟลเดอร์นั้น (`winhttp.dll` อยู่ข้าง `Humankind.exe` และมีโฟลเดอร์ `BepInEx`) อัปเดต: แตกทับของเดิมได้เลย
 4. เปิดเกม → **Options → Interface/Language** ตั้งภาษาเป็น **English** ข้อความภาษาอังกฤษทั้งหมดจะเป็นไทย
